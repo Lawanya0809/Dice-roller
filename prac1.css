@@ -1,0 +1,38 @@
+
+body{
+    background-color: rgb(192, 187, 187);
+    text-align: center;
+    color: black;
+}
+.container{
+   align-items: center;
+   font-size: 1.5rem;
+   
+}
+#dice{
+    background-color: white;
+    border-radius: 10px;
+    align-items: center;
+    text-align: center;
+    font-size: 1.5rem
+}
+#roll{
+    background-color: hsl(224, 88%, 66%);
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 20px auto;
+    width: 100px;
+    height: 50px;
+}
+#roll:hover{
+    background-color: hsl(224, 88%, 50%);
+    cursor: pointer;
+}
+#dice img{
+    width: 1.5rem;
+    height: 1.5rem;
+    margin: 5px;
+}
